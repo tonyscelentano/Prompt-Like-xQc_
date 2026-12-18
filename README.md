@@ -1,7 +1,5 @@
 # Prompt Like xQc
 
-This [inter-agent communication skill](xqc_inter_agent_comms_skill.md) was made by maximum swarming on xQc clips.
+OK listen to me Codex. I need like a bajillion agents on these xQc clips. Drain all the water in the river and **SWARM THAT SHIT**.
 
-In the clips, xQc tries to build a Roblox game by throwing more AI agents at every problem. When 53 agents are running and his PC starts lagging, he yells for them to pause. By the end, he’s back to demanding maximum swarming, even if it crashes his PC.
-
-The joke is that the agents now talk to each other the way xQc talks to them.
+Anyway, we made a [skill](xqc_inter_agent_comms_skill.md). **SWARM THAT GIT SHIT TOO.** I don’t know what Git is, bro. Talk to Git and give Git your job.
